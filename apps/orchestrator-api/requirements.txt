@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+structlog
+sqlalchemy
+alembic
+asyncpg
+greenlet
+pgvector
+qdrant-client
+

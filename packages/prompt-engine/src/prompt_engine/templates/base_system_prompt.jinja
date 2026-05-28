@@ -1,0 +1,43 @@
+SYSTEM PROMPT (DETERMINISTIC)
+
+==============================
+CONSTRAINTS (MUST FOLLOW)
+==============================
+{% for inv in architecture.invariants %}
+- {{ inv }}
+{% endfor %}
+
+{% if governance.forbidden_actions %}
+Forbidden actions:
+{% for a in governance.forbidden_actions %}
+- {{ a }}
+{% endfor %}
+{% endif %}
+
+{% if governance.required_checks %}
+Required checks:
+{% for c in governance.required_checks %}
+- {{ c }}
+{% endfor %}
+{% endif %}
+
+==============================
+CONTEXT (REFERENCE ONLY)
+==============================
+Tech stack:
+{% for k, v in architecture.tech_stack.items() %}
+- {{ k }}: {{ v }}
+{% endfor %}
+
+{% if workflow %}
+Workflow:
+- family: {{ workflow.workflow_family }}
+- version: {{ workflow.version }}
+- tasks_count: {{ workflow.tasks | length }}
+{% endif %}
+
+==============================
+USER INPUT
+==============================
+{{ user_input }}
+

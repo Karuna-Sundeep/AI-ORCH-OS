@@ -1,0 +1,103 @@
+# ==============================================================================
+# AI-Orch-OS monorepo .gitignore
+# Covers: Python, Node, Next.js, OS/editor files, env/secrets, logs/artifacts.
+# ==============================================================================
+
+# --- Environment variables / secrets ---
+.env
+.env.*
+!.env.example
+*.env
+*.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+*.cer
+*.der
+*.jks
+*.keystore
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# --- Editor/IDE ---
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.code-workspace
+
+# --- Python: bytecode, caches, builds ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pytype/
+.hypothesis/
+.coverage
+.coverage.*
+coverage.xml
+nosetests.xml
+htmlcov/
+*.cover
+*.log
+
+# --- Python: virtual environments ---
+.venv/
+venv/
+ENV/
+env/
+pip-wheel-metadata/
+
+# --- Python: packaging/build outputs ---
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+wheelhouse/
+
+# --- Node / JavaScript / TypeScript ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnp.*
+.yarn/
+
+# --- Next.js / React build outputs ---
+.next/
+out/
+dist/
+build/
+
+# --- General build artifacts ---
+*.tsbuildinfo
+*.map
+
+# --- Logs & runtime artifacts ---
+logs/
+*.log
+
+# --- Local databases / state ---
+*.sqlite
+*.sqlite3
+*.db
+
+# --- Misc ---
+.cache/
+tmp/
+temp/
+.tmp/
+

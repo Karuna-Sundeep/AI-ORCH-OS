@@ -1,0 +1,4 @@
+Async Alembic migrations for orchestrator-api.
+
+This directory is intentionally scaffold-only; no migrations are generated or applied yet.
+

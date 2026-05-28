@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orchestrator-api"
+version = "0.1.0"
+description = "AI Orchestrator API (control-plane) for AI-Orch-OS."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi",
+  "uvicorn",
+  "pydantic",
+  "pydantic-settings",
+  "structlog",
+  # Explicit deps required by local packages at runtime
+  "jinja2",
+  "aiofiles",
+  "sqlalchemy",
+  "alembic",
+  "asyncpg",
+  "greenlet",
+  "pgvector",
+  "qdrant-client",
+  # Local monorepo packages
+  "workflow-kernel @ file:///C:/Users/karun/ai-orch-os/packages/workflow-kernel",
+  "prompt-engine @ file:///C:/Users/karun/ai-orch-os/packages/prompt-engine",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
